@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مجلس الذكاء — بوريو مدير الفريق</title>
+<meta name="description" content="بوريو مدير فريق الذكاء: يوزّع الشغل ويراجع ويدمج وينفّذ بعد الاعتماد.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="مجلس الذكاء">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta name="theme-color" content="#0b0b1e">
+<link rel="preload" href="./fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/cairo-800-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>مجلس الذكاء</h1>
+      <p class="sub">الخمسة في مكان واحد لخدمة تطبيقك. إنت تقول الهدف وتعتمد، وبوريو يدير الفريق كله.</p>
+    </div>
+    <div class="badge-free">مجاني بحدوده</div>
+  </header>
+
+  <div class="manager" role="note">
+    <div class="avatar manager-avatar">ب</div>
+    <div>
+      <h2>بوريو — مدير الفريق</h2>
+      <p>يوزّع الشغل على كل واحد في الحتة اللي هو شاطر فيها، يراجع اللي يرجع، يدمج الصح، وينفّذ بعد موافقتك. مش مقارنة إجابات — شغل فريق.</p>
+    </div>
+  </div>
+
+  <ol class="flow" aria-label="طريقة الشغل">
+    <li><b>١</b><span>إنت: الهدف</span></li>
+    <li><b>٢</b><span>بوريو: التوزيع</span></li>
+    <li><b>٣</b><span>الفريق: التنفيذ</span></li>
+    <li><b>٤</b><span>بوريو: المراجعة والدمج</span></li>
+    <li><b>٥</b><span>إنت: الاعتماد</span></li>
+  </ol>
+
+  <div class="team" id="team"></div>
+
+  <section id="goalSection">
+    <h2>١ — إيه الهدف؟</h2>
+    <p class="hint">اكتب هدفك في قرآنيجرام أو أي شغل، وبوريو يوزّعه: كل واحد ياخد الحتة اللي هو شاطر فيها.</p>
+    <textarea id="goal" rows="3" placeholder="مثال: عايز أطوّر قسم المقامات وأزوّد انتشار سلسلة «مقام إيه ده؟»"></textarea>
+    <div class="presets" id="presets"></div>
+    <button class="btn btn-main" id="distribute">يا بوريو، وزّع الشغل على الفريق</button>
+  </section>
+
+  <section id="tasksSection" hidden>
+    <h2>٢ — مهام الفريق</h2>
+    <p class="hint">انسخ مهمة كل واحد وافتح تطبيقه المجاني والزقها هناك، وبعدين ارجع بالنتيجة هنا. جيميناي بس هو اللي ممكن يشتغل من جوه الصفحة دي مباشرة بمفتاحه المجاني.</p>
+    <div class="progress"><div id="progressBar"></div></div>
+    <p class="hint" id="progressText"></p>
+    <div id="tasks"></div>
+  </section>
+
+  <section id="keysSection">
+    <h2>٣ — مفاتيح الربط</h2>
+    <p class="hint">المفاتيح بتتحفظ على جهازك بس، ومش بتتبعت لأي مكان غير الشركة صاحبة المفتاح.</p>
+    <details>
+      <summary>إعداد المفاتيح</summary>
+      <div class="safe">جيميناي: مفتاحه من Google AI Studio مجاني من غير بطاقة، وبيشتغل بحدود المستوى المجاني. خلي بالك: جوجل ممكن تستخدم اللي تبعته في المستوى المجاني لتحسين منتجاتها، فما تبعتش بيانات حساسة.</div>
+      <label class="small" for="key-gemini">مفتاح جيميناي المجاني</label>
+      <input type="password" id="key-gemini" autocomplete="off" placeholder="الزق المفتاح هنا">
+      <label class="small" for="model-gemini">موديل جيميناي</label>
+      <input type="text" id="model-gemini" value="gemini-3.5-flash-lite">
+      <div class="warn">شات جي بي تي وكلود وجروك: تطبيقاتهم مجانية بحدود، لكن الربط البرمجي (API) عندهم مدفوع ومفيهوش مستوى مجاني. عشان كده زرار التشغيل المباشر بتاعهم مقفول افتراضيًا، ومش هيتفتح غير لو علّمت على الإقرار اللي تحت وحطيت مفتاحك بنفسك.</div>
+      <label class="small" for="key-openai">مفتاح شات جي بي تي (اختياري — مدفوع)</label>
+      <input type="password" id="key-openai" autocomplete="off" placeholder="اختياري">
+      <label class="small" for="key-claude">مفتاح كلود (اختياري — مدفوع)</label>
+      <input type="password" id="key-claude" autocomplete="off" placeholder="اختياري">
+      <label class="small" for="key-grok">مفتاح جروك (اختياري — مدفوع)</label>
+      <input type="password" id="key-grok" autocomplete="off" placeholder="اختياري">
+      <label class="check"><input type="checkbox" id="paidAck"><span>أنا فاهم إن تشغيل شات جي بي تي أو كلود أو جروك بالمفتاح ممكن يخصم من رصيدي عندهم، وموافق أشغّله بنفسي.</span></label>
+      <div class="row">
+        <button class="btn btn-ghost" id="saveKeys">احفظ المفاتيح على الجهاز</button>
+        <button class="btn btn-ghost" id="clearKeys">امسح المفاتيح</button>
+      </div>
+    </details>
+  </section>
+
+  <section id="mergeSection">
+    <h2>٤ — الدمج والاعتماد</h2>
+    <p class="hint">لما النتائج ترجع، ابعت ملف الشغل لبوريو في المحادثة. هو يراجع ويدمج ويعرض عليك خطة التنفيذ، ومفيش حاجة تتنفّذ أو تتنشر غير بعد اعتمادك.</p>
+    <label class="small" for="approval">قرارك</label>
+    <select id="approval">
+      <option>لسه ما اعتمدتش</option>
+      <option>اعتمدت التنفيذ</option>
+      <option>عدّل الأول وارجع لي</option>
+    </select>
+    <div class="row">
+      <button class="btn btn-ghost" id="exportBtn">نزّل ملف الشغل</button>
+      <button class="btn btn-ghost" id="copySynthesis">انسخ طلب الدمج لبوريو</button>
+      <button class="btn btn-ghost" id="resetBtn">ابدأ من جديد</button>
+    </div>
+    <div class="safe">قواعد ثابتة: ما تبعتش لأي واحد بيانات أعضاء أو طلاب أو إيصالات أو كلمات سر. أي نص ديني لازم يرجع لبوريو للتحقق حرفيًا قبل ما يدخل التطبيق. أي اقتراح مدفوع يترفض.</div>
+  </section>
+
+  <footer>شغلك ومفاتيحك بيتحفظوا على جهازك بس.<br>على الموبايل: افتحه من المتصفح وبعدين «إضافة إلى الشاشة الرئيسية» عشان يبقى زي تطبيق.</footer>
+</div>
+<nav class="bottombar" aria-label="تنقّل سريع">
+  <a href="#goalSection">الهدف</a>
+  <a href="#tasksSection">مهام الفريق</a>
+  <a href="#mergeSection">الدمج والاعتماد</a>
+</nav>
+<div class="toast" id="toast"></div>
+<script src="./app.js"></script>
+</body>
+</html>

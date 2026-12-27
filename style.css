@@ -1,0 +1,112 @@
+/* فونت عربي أوضح: IBM Plex Sans Arabic للنصوص وCairo للعناوين — ملفات محلية، تشتغل من غير إنترنت */
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-400-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-500-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-500-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-600-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-600-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-700-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/ibm-plex-sans-arabic-700-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:700 800;font-display:swap;src:url("fonts/cairo-800-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:700 800;font-display:swap;src:url("fonts/cairo-800-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+:root{
+  --bg:#07071a; --bg2:#10102e; --card:rgba(255,255,255,.055); --card2:rgba(255,255,255,.09);
+  --line:rgba(255,255,255,.13); --text:#f4f4ff; --muted:#a7a7c9; --cyan:#22d3ee; --violet:#8b5cf6;
+  --pink:#ec4899; --radius:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;color:var(--text);
+  background:
+    radial-gradient(700px 420px at 85% -5%,rgba(139,92,246,.45),transparent 60%),
+    radial-gradient(600px 400px at 0% 25%,rgba(34,211,238,.28),transparent 60%),
+    radial-gradient(500px 500px at 100% 90%,rgba(236,72,153,.25),transparent 60%),
+    linear-gradient(180deg,var(--bg2),var(--bg));
+  min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:22px 16px 90px}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:6px}
+h1{margin:0;font-size:34px;line-height:1.15;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:6px 0 18px;font-size:15px;line-height:1.7}
+.badge-free{background:rgba(16,185,129,.16);color:#6ee7b7;border:1px solid rgba(16,185,129,.45);
+  padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap;margin-top:6px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.member{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.member.lead{border-color:rgba(34,211,238,.65);box-shadow:0 0 0 1px rgba(34,211,238,.35),0 10px 34px rgba(34,211,238,.14)}
+.avatar{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;margin-bottom:10px}
+.member h3{margin:0 0 4px;font-size:18px}
+.role{color:var(--muted);font-size:13px;line-height:1.6;min-height:42px}
+.chip{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px}
+.chip.ok{background:rgba(16,185,129,.16);color:#6ee7b7;border:1px solid rgba(16,185,129,.4)}
+.chip.key{background:rgba(34,211,238,.14);color:#7dd3fc;border:1px solid rgba(34,211,238,.4)}
+section{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;margin-bottom:16px}
+section h2{margin:0 0 6px;font-size:21px}
+.hint{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 14px}
+textarea,input[type=text],input[type=password],select{width:100%;background:rgba(0,0,0,.32);border:1px solid var(--line);
+  color:var(--text);border-radius:14px;padding:13px 14px;font:inherit;font-size:15px;line-height:1.7;outline:none}
+textarea:focus,input:focus,select:focus{border-color:var(--cyan)}
+textarea{resize:vertical}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.preset{background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:999px;
+  padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;
+  font-weight:800;border-radius:16px;padding:14px 18px;font-size:16px;color:#fff;text-decoration:none}
+.btn-main{width:100%;background:linear-gradient(90deg,var(--violet),var(--pink));box-shadow:0 12px 30px rgba(236,72,153,.28)}
+.btn-ghost{background:var(--card2);border:1px solid var(--line);color:var(--text);font-size:14px;padding:11px 14px;border-radius:13px}
+.btn-small{font-size:13px;padding:10px 13px;border-radius:12px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.task{border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px;background:rgba(0,0,0,.22)}
+.task-head{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+.task-head .avatar{width:40px;height:40px;font-size:17px;margin:0;border-radius:12px}
+.task-head h3{margin:0;font-size:17px}
+.task-head .deliver{color:var(--muted);font-size:13px}
+.task textarea.prompt{min-height:118px;font-size:14px}
+.task textarea.result{min-height:86px;font-size:14px;margin-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.row .btn{flex:1;min-width:118px}
+.status{margin-top:10px}
+label.small{display:block;color:var(--muted);font-size:13px;margin:12px 0 6px;font-weight:700}
+details{border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:rgba(0,0,0,.2)}
+summary{cursor:pointer;font-weight:800;font-size:16px}
+.warn{background:rgba(249,115,22,.12);border:1px solid rgba(249,115,22,.45);color:#fed7aa;
+  border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.8;margin:12px 0}
+.safe{background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.4);color:#a7f3d0;
+  border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.8;margin:12px 0}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.7;color:var(--muted);margin-top:12px}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--pink)}
+.toast{position:fixed;inset-inline:16px;bottom:18px;max-width:728px;margin:auto;background:#17173a;
+  border:1px solid rgba(34,211,238,.5);color:var(--text);border-radius:16px;padding:14px 16px;
+  font-weight:700;text-align:center;opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;z-index:50}
+.toast.show{opacity:1;transform:none}
+.progress{height:10px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));transition:width .35s}
+footer{color:var(--muted);font-size:13px;line-height:1.9;text-align:center;margin-top:8px}
+@media(max-width:430px){h1{font-size:30px}.team{gap:10px}.member{padding:14px}.role{min-height:62px}}
+
+/* ويب سايت الموبايل: بوريو المدير + تنقّل سفلي */
+.manager{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(135deg,rgba(14,165,233,.18),rgba(139,92,246,.16),rgba(236,72,153,.12));border:1px solid rgba(34,211,238,.55);border-radius:24px;padding:18px;margin:4px 0 14px;box-shadow:0 14px 36px rgba(34,211,238,.12)}
+.manager h2{margin:2px 0 6px;font-size:22px}
+.manager p{margin:0;color:var(--muted);font-size:14px;line-height:1.8}
+.manager-avatar{flex:0 0 auto;width:56px;height:56px;border-radius:18px;font-size:26px;margin:0;background:linear-gradient(135deg,#0ea5e9,#2563eb)}
+.flow{list-style:none;display:flex;gap:6px;padding:0;margin:0 0 18px;overflow-x:auto;scrollbar-width:none}
+.flow::-webkit-scrollbar{display:none}
+.flow li{flex:1 0 auto;display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 11px;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.flow b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--violet),var(--pink));color:#fff;font-size:12px}
+.member.lead{grid-column:1/-1}
+.bottombar{position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;max-width:736px;margin:auto;display:flex;gap:6px;padding:8px;border-radius:20px;background:rgba(11,11,30,.82);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.bottombar a{flex:1;text-align:center;color:var(--text);text-decoration:none;font-weight:800;font-size:13px;padding:11px 6px;border-radius:14px;background:rgba(255,255,255,.06)}
+.bottombar a:active{background:rgba(139,92,246,.35)}
+.wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(86px + env(safe-area-inset-bottom))}
+section{scroll-margin-top:16px}
+@media(max-width:430px){.manager{padding:16px}.manager h2{font-size:20px}.bottombar a{font-size:12px}}
+.flow{flex-wrap:wrap;overflow:visible}
+.flow li{flex:1 1 30%;justify-content:center}
+.member.lead .role{min-height:0}
+
+/* العناوين والأزرار بخط Cairo، والنصوص بـ IBM Plex Sans Arabic */
+h1,h2,h3,summary,.btn,.bottombar a,.badge-free,.chip,.flow li{font-family:"Cairo","IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif}
+h1{font-weight:800;line-height:1.35}
+h2,h3{font-weight:800;line-height:1.5}
+body{font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.sub,.hint,.manager p,.role{font-weight:500}
+textarea,input,select{font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif}
